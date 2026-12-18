@@ -2,7 +2,7 @@
 
 # 🛰️ Bug Bounty Atlas
 
-**Three awesome-lists. One deduplicated, classified, searchable knowledge base — plus the playbooks to use it.**
+**Searchable offline bug bounty atlas with curated write-ups, category guides, playbooks, and structured datasets.**
 
 `1302` unique entries · `792` writeups · `468` programs · `22` platforms · `53` duplicates removed
 
