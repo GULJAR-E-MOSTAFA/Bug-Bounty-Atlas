@@ -1,0 +1,8442 @@
+[
+ {
+  "title": "123Contact Form",
+  "url": "http://www.123contactform.com/security-acknowledgements.htm",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "123contactform.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "347a23feac",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "99designs",
+  "url": "https://hackerone.com/99designs",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "c58190bc46",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Abacus",
+  "url": "https://bugcrowd.com/abacus",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "d252b3b32f",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Acquia",
+  "url": "mailto:security@acquia.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "afb2be87ae",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ActiveCampaign",
+  "url": "mailto:security@activecampaign.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "d97830f8d2",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ActiveProspect",
+  "url": "mailto:security@activeprospect.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "419c5532c1",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Adobe",
+  "url": "https://hackerone.com/adobe",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "ec53c9cc44",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "AeroFS",
+  "url": "mailto:security@aerofs.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "34290ef299",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Airbitz",
+  "url": "https://cobalt.io/airbitz",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "ee028dd6d0",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Airbnb",
+  "url": "https://hackerone.com/airbnb",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "b7fa7eb84f",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Algolia",
+  "url": "https://hackerone.com/algolia",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "8324b91f1e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Altervista",
+  "url": "http://en.altervista.org/feedback.php?who=feedback",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "en.altervista.org",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "e0bc5e7a4d",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Altroconsumo",
+  "url": "https://go.intigriti.com/altroconsumo",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "62b6c2b8db",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Amara",
+  "url": "mailto:security@amara.org",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "da820ba3a0",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Amazon Web Services",
+  "url": "mailto:aws-security@amazon.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "917c8cc4fb",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Amazon.com",
+  "url": "mailto:security@amazon.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "3c13ba4c13",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ANCILE Solutions Inc.",
+  "url": "https://bugcrowd.com/ancile",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "39945fabce",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Anghami",
+  "url": "https://hackerone.com/anghami",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "3d2423906e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ANXBTC",
+  "url": "https://cobalt.io/anxbtc",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "b2dbc441f2",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Apache httpd",
+  "url": "https://hackerone.com/ibb-apache",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "96412cc5b0",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Appcelerator",
+  "url": "mailto:Infosec@appcelerator.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "622d30e8bc",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Apple",
+  "url": "mailto:product-security@apple.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "04b16212af",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Apptentive",
+  "url": "https://www.apptentive.com/contact",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "apptentive.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "618ef355ee",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Aptible",
+  "url": "mailto:security@aptible.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "89d4e59cac",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Ardour",
+  "url": "http://tracker.ardour.org/my_view_page.php",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "tracker.ardour.org",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "bfd2276c03",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Arkane",
+  "url": "https://go.intigriti.com/arkanenetwork",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "36260101ec",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ARM mbed",
+  "url": "mailto:whitehat@polarssl.org",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "fa68e839f3",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Asana",
+  "url": "mailto:security@asana.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "4c7aeb8f11",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ASP4all",
+  "url": "mailto:support@asp4all.nl",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "689a20d8a0",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "AT&T",
+  "url": "https://bugbounty.att.com/bugform.php",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugbounty.att.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "4e528be7f9",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Atlassian",
+  "url": "https://securitysd.atlassian.net/servicedesk/customer/portal/2",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "securitysd.atlassian.net",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "312467c688",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Attack-Secure",
+  "url": "mailto:admin@attack-secure.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "298544df21",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Authy",
+  "url": "mailto:security@authy.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "8a725d41d6",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Automattic",
+  "url": "https://hackerone.com/automattic",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "b6a93d4fef",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Avast!",
+  "url": "mailto:bugs@avast.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "e5a4b4e401",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Avira",
+  "url": "mailto:vulnerabilities@avira.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "dd8ea66cf6",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "AwardWallet",
+  "url": "https://cobalt.io/awardwallet",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "3f1b3893bc",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Badoo",
+  "url": "https://corp.badoo.com/en/security/#send_bid",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "corp.badoo.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "7385e61ea6",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Barracuda",
+  "url": "https://bugcrowd.com/barracuda",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "b254cf3310",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Base",
+  "url": "https://go.intigriti.com/base",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "dc2c5d1dba",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Basecamp",
+  "url": "mailto:security@basecamp.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "599f159a66",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Beanstalk",
+  "url": "https://wildbit.wufoo.com/forms/wildbit-security-response",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "wildbit.wufoo.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "0f050f643e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "BillGuard",
+  "url": "https://cobalt.io/billguard",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "c688c8d2f9",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Billys Billing",
+  "url": "https://cobalt.io/billys-billing",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "ce6105e478",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Binary.com",
+  "url": "https://hackerone.com/binary",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "cd6d659de5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Binary.com Cashier",
+  "url": "https://hackerone.com/binary_cashier",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "3e12016d26",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "BitBandit.eu",
+  "url": "https://cobalt.io/bitbandit-eu",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "4674817622",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Bitcasa",
+  "url": "mailto:security@bitcasa.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "a02ee99a0c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "BitCasino",
+  "url": "https://cobalt.io/bitcasino",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "0c957f84c9",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "BitGo",
+  "url": "https://cobalt.io/bitgo",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "f2c388b1e8",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "BitHealth",
+  "url": "https://cobalt.io/bithealth",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "a22501ff5b",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "BitHunt",
+  "url": "https://hackerone.com/bithunt",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "67a769e1c2",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "BitMEX",
+  "url": "https://cobalt.io/bitmex",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "5534bb3f46",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Bitoasis",
+  "url": "https://cobalt.io/bitoasis",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "7abfa9b893",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Bitpagos",
+  "url": "https://cobalt.io/bitpagos",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "3b57f96ce2",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Bitrated",
+  "url": "https://cobalt.io/bitrated",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "a4a93c9e31",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Bitreserve",
+  "url": "https://cobalt.io/bitreserve",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "b80ddbbc38",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Bitspark",
+  "url": "https://cobalt.io/bitspark",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "ca33fb7313",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Bitwage",
+  "url": "https://cobalt.io/bitwage",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "6f53dfc6e8",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "BitWall",
+  "url": "mailto:request@bitwall.io",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "088e0cb839",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "BitYes",
+  "url": "https://cobalt.io/bityes",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "83f774138c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "BlackBerry",
+  "url": "https://global.blackberry.com/secure/report-an-issue/en.html",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "global.blackberry.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "34c173adc9",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Blackboard",
+  "url": "mailto:learnsecurity@blackboard.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "0450cdcf41",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Blackphone",
+  "url": "https://bugcrowd.com/blackphone",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "6640458ac4",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Blesta",
+  "url": "mailto:security@blesta.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "154d881123",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Block.io",
+  "url": "https://hackerone.com/blockio",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "38bed24d3a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Block.io, Inc.",
+  "url": "https://cobalt.io/block-io-inc",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "7ee20eb464",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Blockchain.info",
+  "url": "https://cobalt.io/blockchain-info",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "61a03ab53a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "BlockScore",
+  "url": "https://cobalt.io/blockscore",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "48103cca0e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Bookfresh",
+  "url": "https://hackerone.com/bookfresh",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "69abfe495c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Box",
+  "url": "mailto:security-reports@box.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "806bd23a6c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Braintree",
+  "url": "mailto:security@braintreepayments.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "9361ac0484",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [
+   "payments"
+  ],
+  "curated_score": 1
+ },
+ {
+  "title": "Brussels Airlines",
+  "url": "https://go.intigriti.com/brusselsairlines",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "c894b7863f",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "BTC_sx",
+  "url": "https://cobalt.io/btc-sx",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "3704f0bb50",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Buffer",
+  "url": "mailto:security@bufferapp.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "d859249b4d",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "BX.in.th",
+  "url": "https://cobalt.io/bx-in-th",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "d99f3d757c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "C2FO",
+  "url": "https://hackerone.com/c2fo",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "e7ac579d82",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Campaign Monitor",
+  "url": "https://help.campaignmonitor.com/contact",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "help.campaignmonitor.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "59ae23e676",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "CARD.com",
+  "url": "https://bugcrowd.com/card",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "4256e36dcc",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Catchafire",
+  "url": "https://cobalt.io/catchafire",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "38e1638848",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Caviar",
+  "url": "https://hackerone.com/caviar",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "5be5ab0b56",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "CCBill",
+  "url": "mailto:bugrewards@ccbill.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "2586adeb27",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "CERT/CC",
+  "url": "https://hackerone.com/cert",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "3695eee0fa",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Certly",
+  "url": "https://hackerone.com/certly",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "ec7043bf23",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ChainPay",
+  "url": "https://cobalt.io/chainpay",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "93c13c1676",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ChangeTip",
+  "url": "https://cobalt.io/changetip",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "6d9568aea4",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Chargify",
+  "url": "https://bugcrowd.com/chargify",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "3dc806f369",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Chromium Project",
+  "url": "https://code.google.com/p/chromium/issues/entry?template=Security%20Bug",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "code.google.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "da74b3d363",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Circle",
+  "url": "https://cobalt.io/circle",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "ea7cfc5949",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "CircleCI",
+  "url": "mailto:security@circleci.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "e9e0a70ca7",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Cisco",
+  "url": "http://www.cisco.com/web/about/security/psirt/security_vulnerability_policy.html#roosfassv",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cisco.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "1bd71bc906",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ClickUp",
+  "url": "https://clickup.com/bug-bounty",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "clickup.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "23494190fc",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Clojars",
+  "url": "mailto:contact@clojars.org",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "485c69ed9b",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "CloudFlare",
+  "url": "https://hackerone.com/cloudflare",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "1d3d1df2b6",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Cobalt",
+  "url": "https://cobalt.io/cobalt",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "5e54f03f27",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Code Climate",
+  "url": "mailto:security@codeclimate.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "93e7f652aa",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "CodeIgniter",
+  "url": "https://hackerone.com/codeigniter",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "f49fce479c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "CodePen",
+  "url": "https://bugcrowd.com/codepen",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "479ea27e8f",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Coin Republic",
+  "url": "https://cobalt.io/coin-republic",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "386e443b93",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Coin.Space",
+  "url": "https://hackerone.com/coinspace",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "a0ff80cd35",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Coinage",
+  "url": "https://cobalt.io/coinage",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "9c6414c320",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Coinbase",
+  "url": "https://hackerone.com/coinbase",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "c598804ebe",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "CoinDaddy",
+  "url": "https://cobalt.io/coindaddy",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "43f873b1ba",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Coinkite",
+  "url": "mailto:feedback@coinkite.com?subject=%5BVulnerability%5D%20-%20",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "8d4b6277ad",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Coinport",
+  "url": "https://cobalt.io/coinport",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "e0dfb4d73b",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "coins.ph",
+  "url": "https://cobalt.io/coins-ph",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "daf0b02330",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Cointrader.net",
+  "url": "https://cobalt.io/cointrader-net",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "f48ca07d69",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Coinvoy",
+  "url": "https://cobalt.io/coinvoy",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "4028e57b48",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Collishop",
+  "url": "https://go.intigriti.com/collishop",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "d52eee37c0",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Colruyt",
+  "url": "https://go.intigriti.com/colruyt",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "433a5510e4",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Compose",
+  "url": "mailto:security@compose.io",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "f1b3f1c327",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "concrete5",
+  "url": "https://hackerone.com/concrete5",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "b17f120525",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Constant Contact",
+  "url": "mailto:vulnerability@constantcontact.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "dd79359cda",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Counterparty",
+  "url": "https://cobalt.io/counterparty",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "44b7193730",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Coupa",
+  "url": "mailto:security@coupa.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "46b63d6fd8",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Coursera",
+  "url": "https://hackerone.com/coursera",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "233d567299",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "cPanel",
+  "url": "mailto:security@cpanel.net",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "f2dbf8bcc2",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "cPaperless",
+  "url": "mailto:support@cPaperless.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "b5430f5280",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Crix.io",
+  "url": "https://cobalt.io/crixio",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "405b1c7684",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Cross Border Fines",
+  "url": "https://go.intigriti.com/crossborderfines",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "5d8d0fea4a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "CrowdShield",
+  "url": "https://crowdshield.com/bug-bounty-list.php?bug_bounty_program=crowdshield",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "crowdshield.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "e80bcf2645",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Cryptocat",
+  "url": "https://github.com/cryptocat/cryptocat/issues",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "github.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "github",
+  "id": "6a860e17b5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Cupcake",
+  "url": "mailto:security@cupcake.io",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "cab53ea59c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "CustomerInsight",
+  "url": "mailto:admin@customerinsight.ca",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "064b01e8e5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Cylance",
+  "url": "https://hackerone.com/cylance",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "c5881bcc1e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Dato Capital",
+  "url": "mailto:security%40datocapital.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "2e7c00c64f",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Detectify",
+  "url": "mailto:disclosure@detectify.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "3ff8ea6a80",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "De Volkskrant",
+  "url": "https://go.intigriti.com/devolkskrant",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "6443502063",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Delen Private Bank",
+  "url": "https://go.intigriti.com/delen",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "0f2a5282f1",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "DigitalOcean",
+  "url": "mailto:security@digitalocean.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "0d98669a14",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "DigitalSellz",
+  "url": "https://hackerone.com/digitalsellz",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "857870b4b9",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Django",
+  "url": "https://hackerone.com/django",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "54ee655d5e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Doorkeeper",
+  "url": "mailto:info@doorkeeper.jp",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "55010164df",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "DoSomething",
+  "url": "https://cobalt.io/dosomething",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "51a27477ab",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "DPD",
+  "url": "mailto:security@dpd.zendesk.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "c003ae9813",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Dragon King",
+  "url": "https://hackenproof.com/neverdie/dragon-king",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackenproof.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "2e5ca64dd9",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Dreambaby",
+  "url": "https://go.intigriti.com/dreamland",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "7eae973d97",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Dreamland",
+  "url": "https://go.intigriti.com/dream",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "7d1789290f",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Dropbox",
+  "url": "https://hackerone.com/dropbox",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "bcfef8c02c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Dropbox Acquisitions",
+  "url": "https://hackerone.com/dropbox-acquisitions",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "78181f6ee4",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Drupal",
+  "url": "https://www.drupal.org/node/101494",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "drupal.org",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "3fa7159d57",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "eBay",
+  "url": "http://pages.ebay.com/securitycenter/Researchers.html",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "pages.ebay.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "ac6984a2b5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Eclipse",
+  "url": "mailto:security@eclipse.org",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "37ce7c36f1",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "eHealth Hub VZN KUL",
+  "url": "https://go.intigriti.com/ehealthhubvznkul",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "f62f1d2a75",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "EMC",
+  "url": "mailto:security_alert@emc.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "8a7bf89d7e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Enano",
+  "url": "mailto:security@enanocms.org",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "0e8cb87630",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Engine Yard",
+  "url": "mailto:security@engineyard.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "31f8d0448a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Envoy",
+  "url": "https://hackerone.com/envoy",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "79bbf2d31a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Eobot",
+  "url": "https://cobalt.io/eobot",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "19da18a5c2",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "EthnoHub",
+  "url": "mailto:security@ethnohub.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "0ac0ba2d83",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Etsy",
+  "url": "https://www.etsy.com/bounty",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "etsy.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "b4c7508bf4",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "EVE",
+  "url": "mailto:security@ccpgames.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "b0a1c43935",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Event Espresso",
+  "url": "http://eventespresso.com/report-a-security-vulnerability",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "eventespresso.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "00d7f39f50",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Everitoken",
+  "url": "https://hackenproof.com/everitoken/everitoken-blockchain",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackenproof.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "225177c1b9",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Evernote",
+  "url": "mailto:security@evernote.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "1d51179b58",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "EURid",
+  "url": "https://go.intigriti.com/eurid",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "43536b775a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Expatistan",
+  "url": "mailto:gerardo@expatistan.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "6a4a1e5c57",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ExpressionEngine",
+  "url": "https://hackerone.com/expressionengine",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "0642514d9c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Ezbob",
+  "url": "https://cobalt.io/ezbob",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "e7fd6a8ae4",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Facebook",
+  "url": "https://www.facebook.com/whitehat",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "facebook.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "37260fb80b",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Faceless",
+  "url": "https://hackerone.com/faceless",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "f707657a56",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Factlink",
+  "url": "https://hackerone.com/factlink",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "5b7071558f",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "FanFootage",
+  "url": "https://hackerone.com/fanfootage",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "28717fc736",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "FastSlots",
+  "url": "https://cobalt.io/fastslots",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "cb4103a467",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Flash",
+  "url": "https://hackerone.com/flash",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "3d8464aefd",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Flood",
+  "url": "mailto:support@flood.io",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "24bf5ea5dc",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Flow Dock",
+  "url": "mailto:security@flowdock.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "e912235f55",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Flox",
+  "url": "https://hackerone.com/flox",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "c8856105c6",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Fluxiom",
+  "url": "mailto:security@fluxiom.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "a6e8a93da6",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Fog Creek",
+  "url": "http://www.fogcreek.com/contact",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "fogcreek.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "4b2439abad",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "FormAssembly",
+  "url": "mailto:security@formassembly.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "11ffb19eab",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Founder Bliss",
+  "url": "https://cobalt.io/founder-bliss",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "bd1b16e5da",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Foursquare",
+  "url": "mailto:security@foursquare.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "6920decf28",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Freelancer",
+  "url": "mailto:security-reporting@freelancer.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "de924e6257",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Gallery",
+  "url": "mailto:security@galleryproject.org",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "b2b694fa47",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Gamma",
+  "url": "mailto:security-alert@intergamma.nl",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "1b0cb2615c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Gemfury",
+  "url": "mailto:security@gemfury.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "542d27a792",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "General Motors",
+  "url": "https://hackerone.com/gm",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "0b606e6956",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "GhostMail",
+  "url": "https://hackerone.com/gmguys",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "fb68c342d3",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "GitHub",
+  "url": "https://bounty.github.com/submit-a-vulnerability.html",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bounty.github.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "github",
+  "id": "c8007a444c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "GitLab",
+  "url": "https://hackerone.com/gitlab",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "3f8ec19240",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "GlassWire",
+  "url": "https://hackerone.com/glasswire",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "a7fb1e3bcc",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Gliph",
+  "url": "mailto:security@gli.ph",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "9512a16b69",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "GlobaLeaks",
+  "url": "https://hackerone.com/globaleaks",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "dfcb80569c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [
+   "info-disclosure"
+  ],
+  "curated_score": 1
+ },
+ {
+  "title": "Google PRP",
+  "url": "mailto:security-patches@google.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "460c8756e0",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Google VRP",
+  "url": "https://www.google.com/about/appsecurity/reward-program/index.html",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "google.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "9cf2447f92",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Grammarly",
+  "url": "https://hackerone.com/grammarly",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "ecc83f58ce",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Gratipay",
+  "url": "https://hackerone.com/gratipay",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "2fcbc2e8ac",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "GreenAddress",
+  "url": "https://cobalt.io/greenaddress",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "690f665371",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Greenhouse.io",
+  "url": "https://hackerone.com/greenhouse",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "0966f0b614",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Grok Learning",
+  "url": "mailto:security@groklearning.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "dc706e4f28",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "HackenProof",
+  "url": "https://hackenproof.com/hacken/hackenproof",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackenproof.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "9671103fe2",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "HackerOne",
+  "url": "https://hackerone.com/security",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "78c0efd56e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Harmony",
+  "url": "mailto:security@collectiveidea.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "c3955ab8f8",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Heroku",
+  "url": "https://bugcrowd.com/heroku",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "28bdf110be",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Hex-Rays",
+  "url": "mailto:bugbounty@hex-rays.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "338fc112f5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Hive Wallet",
+  "url": "https://cobalt.io/hive-wallet",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "245be7e870",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Hootsuite",
+  "url": "mailto:security@hootsuite.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "9d0c579700",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "HTC",
+  "url": "mailto:security@htc.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "1c74585dac",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Huawei",
+  "url": "mailto:psirt@huawei.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "ecc91a60e5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Hubdia",
+  "url": "https://hackerone.com/hubdia",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "0dee84122b",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Humble Bundle",
+  "url": "https://bugcrowd.com/humblebundle",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "25b11cd6e6",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "IAM KU Leuven",
+  "url": "https://go.intigriti.com/kuleuvenlogin",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "9bd3a6d8b0",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Ian Dunn",
+  "url": "https://hackerone.com/iandunn-projects",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "29c1417d71",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "IBM",
+  "url": "https://www.ibm.com/scripts/contact/contact/us/en/security_vulnerabilities",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "ibm.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "d887feb499",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ICEcoder",
+  "url": "https://bugcrowd.com/icecoder",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "4778268405",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Iconfinder",
+  "url": "mailto:support@iconfinder.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "f98d97acb3",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Ifixit",
+  "url": "mailto:security@ifixit.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "fa8b594896",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Imgur",
+  "url": "https://hackerone.com/imgur",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "daacd8a2c1",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ImpressPages",
+  "url": "https://cobalt.io/impresspages",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "a699ff76d8",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Indeed",
+  "url": "https://bugcrowd.com/indeed",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "7ebbc42388",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Independent Reserve",
+  "url": "https://cobalt.io/independent-reserve",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "7becd745f2",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Informatica",
+  "url": "https://hackerone.com/informatica",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "f0a400e55c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "IntegraXor",
+  "url": "http://www.integraxor.com/support.html",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "integraxor.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "73127f911f",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Internetwache",
+  "url": "mailto:security@internetwache.org",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "04ec23f533",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "InVision",
+  "url": "https://hackerone.com/invision",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "82a51470a3",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "IRCCloud",
+  "url": "https://hackerone.com/irccloud",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "2f2d418355",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "itBit Exchange",
+  "url": "https://hackerone.com/itbit",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "3fc0cb3e84",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ITRP",
+  "url": "mailto:security@itrp.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "d91a02753d",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "itsme",
+  "url": "https://go.intigriti.com/itsme",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "63e022bf4c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "joola.io",
+  "url": "https://hackerone.com/joola-io",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "9f475f93ed",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Joomla",
+  "url": "http://vel.joomla.org/submit-vel",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "vel.joomla.org",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "ad02439ce5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "JRuby",
+  "url": "mailto:security@jruby.org",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "3c25ac8314",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "jsDelivr",
+  "url": "https://hackerone.com/jsdelivr",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "9f1bc60d3e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Juniper",
+  "url": "mailto:sirt@juniper.net",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "4db1ded662",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Kadira",
+  "url": "https://hackerone.com/kadira",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "aaa0c0b24f",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Kaneva",
+  "url": "mailto:security@kaneva.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "c36776fcbe",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Kayako",
+  "url": "http://my.kayako.com/Tickets/Submit",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "my.kayako.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "61bb8bbebf",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Kenna",
+  "url": "https://bugcrowd.com/riskio",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "8f3aa0d59c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Keybase",
+  "url": "https://hackerone.com/keybase",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "5717acc6f7",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Khan Academy",
+  "url": "https://hackerone.com/khanacademy",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "11380522aa",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "SKB Kontur",
+  "url": "https://kontur.ru/.well-known/security.txt",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "kontur.ru",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "f425e599f6",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Kraken",
+  "url": "mailto:bugbounty@kraken.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "a94ba822f1",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Kinepolis",
+  "url": "https://go.intigriti.com/kinepolis",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "de4eb21076",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Kuna",
+  "url": "https://hackenproof.com/kuna/kuna-crypto-exchange",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackenproof.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "ccfbb3a9d7",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Lancor Income",
+  "url": "https://cobalt.io/lancor-income",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "9743100e83",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "LastPass",
+  "url": "mailto:security@lastpass.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "b9fb707f2e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "LaunchKey",
+  "url": "mailto:security@launchkey.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "d340e7bea9",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Lean Testing",
+  "url": "https://hackerone.com/leantesting",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "a4581bb2b8",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Librato",
+  "url": "mailto:security@librato.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "099a8847d4",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "LibSass",
+  "url": "https://hackerone.com/libsass",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "584646981a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Liferay",
+  "url": "mailto:security@liferay.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "43e242b8e3",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Line",
+  "url": "https://bugbounty.linecorp.com/en/",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugbounty.linecorp.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "be381996eb",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "LinkedIn",
+  "url": "mailto:security@linkedin.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "4ffc609396",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "LiveEnsure",
+  "url": "http://www.liveensure.com/contact.php",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "liveensure.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "4b86f6c33a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "LocalBitcoins",
+  "url": "https://cobalt.io/localbitcoins",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "6cd47887f8",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Localize",
+  "url": "https://hackerone.com/localize",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "fabce8c03d",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Logentries",
+  "url": "mailto:security@logentries.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "d87520cbd1",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Lookout",
+  "url": "mailto:security@lookout.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "4e1965a822",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Magento",
+  "url": "mailto:security@magento.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "8366e4b08b",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "MAGIX",
+  "url": "mailto:security@magix.net",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "3743935863",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Mahara",
+  "url": "mailto:security@mahara.org",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "e67420542a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "MaiCoin",
+  "url": "https://cobalt.io/maicoin",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "610b165824",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Mail.Ru",
+  "url": "https://hackerone.com/mailru",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "01040b7bee",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Mailbird",
+  "url": "https://cobalt.io/mailbird",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "04964f00cb",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "MailChimp",
+  "url": "http://mailchimp.com/about/security-response/",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "mailchimp.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "639b1be695",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ManageBGL",
+  "url": "https://cobalt.io/managebgl",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "9af38432c1",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ManageWP",
+  "url": "mailto:security@managewp.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "dab0314f0c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "MapLogin",
+  "url": "https://hackerone.com/maplogin",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "898dbceb0d",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Marietje Schaake",
+  "url": "https://go.intigriti.com/marietjeschaake",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "e5ffd66e5e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Marktplatts",
+  "url": "https://hackerone.com/marktplaats",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "9234152902",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Mavenlink",
+  "url": "https://hackerone.com/mavenlink",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "e8fc80333f",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Maximum",
+  "url": "https://hackerone.com/maximum",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "48219dff01",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "MCProHosting",
+  "url": "https://bugcrowd.com/mcprohostings",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "81e6acff4b",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "MEGA",
+  "url": "mailto:bugs@mega.co.nz",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "1f35f2cf2e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Mercury",
+  "url": "https://cobalt.io/mercury",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "fd6d6ec193",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Meteor",
+  "url": "https://hackerone.com/meteor",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "25a8731633",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "meXBT",
+  "url": "https://cobalt.io/mexbt",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "3940d2771d",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Microsoft",
+  "url": "mailto:secure@microsoft.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "64583a209d",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Mimecast",
+  "url": "mailto:disclosure@mimecast.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "8bf1a177b9",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Mobile Vikings",
+  "url": "https://go.intigriti.com/mobilevikings",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "6cd6dc2001",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [
+   "android"
+  ],
+  "curated_score": 1
+ },
+ {
+  "title": "Mobile Vikings",
+  "url": "https://hackerone.com/mobilevikings",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "6b2d807d3c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [
+   "android"
+  ],
+  "curated_score": 1
+ },
+ {
+  "title": "Modus CSR",
+  "url": "mailto:security@moduscsr.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "29cd7b15b8",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "MoneyBird",
+  "url": "mailto:security@moneybird.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "ea39704a11",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "MoneyStream",
+  "url": "https://hackerone.com/moneystream",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "ca685a82ec",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Moodle",
+  "url": "mailto:security@moodle.org",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "314e9fea76",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Motorola Solutions",
+  "url": "mailto:security@motorolasolutions.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "66e5c7af4e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Mozilla",
+  "url": "https://www.mozilla.org/en-US/security/bug-bounty/",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "mozilla.org",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "0736412946",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "mynxt.info",
+  "url": "https://cobalt.io/mynxt-info",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "8a29dd466e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "NCSC",
+  "url": "mailto:cert@ncsc.nl",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "315bf8fae3",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Nearby Live",
+  "url": "https://hackerone.com/nearby",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "a7b9672b15",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Nest",
+  "url": "mailto:security@nest.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "0edf9f547c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Netflix",
+  "url": "mailto:security-report@netflix.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "b18df3df8d",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Neverdie Smart Contract",
+  "url": "https://hackenproof.com/neverdie/neverdie-smart-contract",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackenproof.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "e5b9d56d4e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [
+   "smart-contracts"
+  ],
+  "curated_score": 1
+ },
+ {
+  "title": "Neverdie Web",
+  "url": "https://hackenproof.com/neverdie/neverdie-web",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackenproof.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "42eb5e6008",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Nexmo",
+  "url": "https://cobalt.io/nexmo",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "dca2e0d5b7",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Nexuzhealth",
+  "url": "https://go.intigriti.com/nexushealth",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "60d9beaaab",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Nexuzhealth Web PACS",
+  "url": "https://go.intigriti.com/nexuzhealthwebpacs",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "749241af96",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Nginx",
+  "url": "https://hackerone.com/ibb-nginx",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "92bb48d56a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Nitrous",
+  "url": "mailto:security@nitrous.io",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "7970fc1fb0",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Nokia Networks",
+  "url": "mailto:security-alert@nokia.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "28b6a35ab4",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "NoPass",
+  "url": "https://cobalt.io/nopass",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "10269f1918",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "NZRS",
+  "url": "mailto:security@nzrs.net.nz",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "288776e047",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Offensive Security",
+  "url": "mailto:security@offensive-security.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "d4a9cc04d6",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ok.ru",
+  "url": "https://hackerone.com/ok",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "f68d6ed145",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "OKCoin",
+  "url": "https://cobalt.io/okcoin",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "ddb39a8519",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "OkCupid",
+  "url": "https://hackerone.com/okcupid",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "60b9bbb8f5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Olark",
+  "url": "mailto:security@olark.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "8d4a20a982",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "OneSpan Mobile",
+  "url": "https://go.intigriti.com/vascomobileproducts",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "2c111854a3",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [
+   "android"
+  ],
+  "curated_score": 1
+ },
+ {
+  "title": "OneSpan Server Products",
+  "url": "https://go.intigriti.com/vascoserver-sideproducts",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "deaf627bd0",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Opal Cryptocurrency",
+  "url": "https://cobalt.io/opal-cryptocurrency",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "480ee65d36",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Openfolio",
+  "url": "https://hackerone.com/openfolio",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "73719c0a16",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "OpenSSL",
+  "url": "https://hackerone.com/ibb-openssl",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "a10bc30870",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "OpenStack",
+  "url": "https://security.openstack.org/#how-to-report-security-issues-to-openstack",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "security.openstack.org",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "2c5d6c5049",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "OpenText",
+  "url": "mailto:otst@opentext.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "fb4aab87c7",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Opera",
+  "url": "https://bugs.opera.com/wizarddesktop",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugs.opera.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "20f39a47ba",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Optimizely",
+  "url": "https://cobalt.io/optimizely",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "0f83c0a3e0",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Oracle",
+  "url": "mailto:secalert_us@oracle.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "5179a2961e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ownCloud",
+  "url": "https://hackerone.com/owncloud",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "7a747c5c24",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "PagerDuty",
+  "url": "mailto:security@pagerduty.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "f8547df49a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Panasonic Avionics",
+  "url": "https://hackerone.com/panasonic-aero",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "8fe0e0af8f",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Pantheon",
+  "url": "https://bugcrowd.com/pantheon",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "d6865887b9",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Panzura",
+  "url": "mailto:security@panzura.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "42f2981df4",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Paragon Initiative Enterprises",
+  "url": "https://hackerone.com/paragonie",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "337421fc7c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Paychoice",
+  "url": "mailto:security@paychoice.com.au",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "39b236367b",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "PayMill",
+  "url": "mailto:security@paymill.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "1a43c6c4ec",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "PayPal",
+  "url": "mailto:https://www.paypal.com/bugbounty/register",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "e6196c6cc4",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [
+   "payments"
+  ],
+  "curated_score": 1
+ },
+ {
+  "title": "Paytm",
+  "url": "https://bugbounty.paytm.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugbounty.paytm.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "5d5f4f6391",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Perl",
+  "url": "https://hackerone.com/ibb-perl",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "428047f9c5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Phabricator",
+  "url": "https://hackerone.com/phabricator",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "b234810362",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "PHP",
+  "url": "https://bugs.php.net/report.php",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugs.php.net",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "2172e9d296",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Pidgin",
+  "url": "mailto:security@pidgin.im",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "3da22d0927",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "PikaPay",
+  "url": "mailto:security@pikapay.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "0e3f68ec2c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "PinoyHackNews",
+  "url": "mailto:admin@pinoyhacknews.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "78937fed92",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Pinterest",
+  "url": "https://bugcrowd.com/pinterest",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "49c0d9b18a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Piwik Open Source Analytics",
+  "url": "https://cobalt.io/piwik-open-source-analytics",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "b4096dc43f",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Plone",
+  "url": "mailto:security@plone.org",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "8e5afc668e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Pocket",
+  "url": "mailto:security@getpocket.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "94de7736bc",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Poloniex",
+  "url": "https://cobalt.io/poloniex",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "26e88a3291",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Prezi",
+  "url": "mailto:security-bug-bounty@prezi.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "f1b0590db7",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Projectplace",
+  "url": "https://hackerone.com/projectplace",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "0bf5ab8ef5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "PullReview",
+  "url": "mailto:security@pullreview.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "191fc292e5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Puppet labs",
+  "url": "mailto:security@puppetlabs.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "d2b967fc24",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "PureVPN",
+  "url": "https://bugcrowd.com/purevpn",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "2411835716",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Python",
+  "url": "mailto:security@python.org",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "35e6761a07",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "QIWI",
+  "url": "https://hackerone.com/qiwi",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "879c2b01f6",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Quadriga CX",
+  "url": "https://cobalt.io/quadriga-cx",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "1c41a9c894",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "QuickBT",
+  "url": "https://cobalt.io/quickbt",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "3c283cbb1c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Quora",
+  "url": "https://hackerone.com/quora",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "1b02311130",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Rackspace",
+  "url": "mailto:security@rackspace.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "5c12955f80",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Rdbhost_service",
+  "url": "https://cobalt.io/rdbhost-service",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "07e68abc85",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Red Hat",
+  "url": "mailto:site-security@redhat.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "f5fe901e8c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Reddit",
+  "url": "mailto:security@reddit.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "a4f643e7c4",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Relaso",
+  "url": "mailto:security@relaso.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "b7f21ead0f",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "RelateIQ",
+  "url": "mailto:security@relateiq.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "59080b60eb",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Release Wire",
+  "url": "http://www.releasewire.com/about/contact",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "releasewire.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "4fd2bea563",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Respondly",
+  "url": "https://hackerone.com/respondly",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "44d2711410",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Revive Adserver",
+  "url": "https://hackerone.com/revive_adserver",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "a73affcfbe",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Ribose",
+  "url": "https://www.ribose.com/feedbacks/security",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "ribose.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "94b69c91d5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Ripio",
+  "url": "https://cobalt.io/ripio",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "30bd2d5121",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Ripple",
+  "url": "mailto:bugs@ripple.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "f0736b946d",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Riskalyze",
+  "url": "mailto:security@riskalyze.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "2aec430cad",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Romit",
+  "url": "https://hackerone.com/romit",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "0537b36d23",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Ruby",
+  "url": "mailto:security@ruby-lang.org",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "82cf14eb86",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Ruby on Rails",
+  "url": "https://hackerone.com/rails",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "d6dfb9b389",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Salesforce",
+  "url": "mailto:security@salesforce.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "463bebbf96",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Samsung TV",
+  "url": "https://samsungtvbounty.com/ReportBug.aspx",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "samsungtvbounty.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "3b0c2f3616",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Sandbox Escape",
+  "url": "https://hackerone.com/sandbox",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "ecc9a2d844",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "SAP",
+  "url": "mailto:secure@sap.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "5cb29f0034",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Schuberg Philis",
+  "url": "mailto:abuse@schubergphilis.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "09a732ada2",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Scorpion Software",
+  "url": "mailto:security@scorpionsoft.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "a26f1875aa",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Secret",
+  "url": "https://hackerone.com/secret",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "c4f63832ef",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [
+   "info-disclosure"
+  ],
+  "curated_score": 1
+ },
+ {
+  "title": "Secure Works",
+  "url": "mailto:security@secureworks.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "40c55952f0",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Sellfy",
+  "url": "http://docs.sellfy.com/contact",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "docs.sellfy.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "d15312f7ba",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Sentiance",
+  "url": "https://go.intigriti.com/sentiance",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "28a7ded9e2",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ServiceRocket",
+  "url": "https://bugcrowd.com/servicerocket",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "1aa1e0d4de",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ShareLaTeX",
+  "url": "mailto:team@sharelatex.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "84a8c1d107",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Sherpany",
+  "url": "https://cobalt.io/sherpany",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "bda93891d6",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Shopify",
+  "url": "https://hackerone.com/shopify",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "1c2090ff1a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Sifter",
+  "url": "mailto:security@sifterapp.com?subject=%27Security%20Vulnerability%20Report%27",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "b82358e835",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Silent Circle",
+  "url": "https://bugcrowd.com/silentcircle",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "51b37a29fc",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Simple",
+  "url": "https://bugcrowd.com/simple",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "7d26f5a5ee",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "SiteGround",
+  "url": "mailto:responsible-disclosure@siteground.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "a9c0e92332",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Skoodat",
+  "url": "mailto:security@skoodat.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "bb4660d077",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Skrill",
+  "url": "https://cobalt.io/skrill",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "45da481261",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Skyscanner",
+  "url": "https://bugcrowd.com/skyscanner",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "83c4d8c702",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Slack",
+  "url": "https://hackerone.com/slack",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "ef00723093",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Snapchat",
+  "url": "https://hackerone.com/snapchat",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "4a9d63b980",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Snappy",
+  "url": "mailto:security@userscape.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "4035449cda",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Sonatype",
+  "url": "mailto:security@sonatype.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "cecdff56ab",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Sony",
+  "url": "https://secure.sony.net/form",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "secure.sony.net",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "655fc7ef07",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "SoundCloud",
+  "url": "https://scsecurity.freshdesk.com/support/tickets/new",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "scsecurity.freshdesk.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "a5f5bd8831",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Spaargids",
+  "url": "https://go.intigriti.com/spaargids",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "cfa1a51a15",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "SpectroCoin",
+  "url": "https://cobalt.io/spectrocoin",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "fcff788a10",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Spendbitcoins",
+  "url": "https://cobalt.io/spendbitcoins",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "258a233ffd",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "SplashID",
+  "url": "https://bugcrowd.com/splashid",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "3ba64fc2c0",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Splitwise",
+  "url": "mailto:security@splitwise.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "27460daf95",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Spotify",
+  "url": "mailto:security@spotify.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "1b0f5b01f9",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Sprout Social",
+  "url": "mailto:security@sproutsocial.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "3e1527efc9",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Square",
+  "url": "https://hackerone.com/square",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "a3734cdc71",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Square Open Source",
+  "url": "https://hackerone.com/square-open-source",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "a5e396aad8",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "StatusPage",
+  "url": "https://bugcrowd.com/sunrise",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "0329fcb974",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "StopTheHacker",
+  "url": "https://hackerone.com/stopthehacker",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "642271cf67",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Student Assessment System",
+  "url": "https://go.intigriti.com/printscan",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "45af2847b5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Studio 100",
+  "url": "https://go.intigriti.com/studio100",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "82707ec9ca",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Subledger",
+  "url": "https://cobalt.io/subledger",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "fe08b2cf7b",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Subrosa",
+  "url": "https://cobalt.io/subrosa",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "f4a54a9ce5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Sucuri",
+  "url": "https://hackerone.com/sucuri",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "6ace6bc76a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Suivo",
+  "url": "https://go.intigriti.com/suivoweb",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "4b582cbeac",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Symantec",
+  "url": "mailto:secure@symantec.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "a3fdb7ba62",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Taptalk",
+  "url": "https://hackerone.com/taptalk",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "5ee3712794",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Tarsnap",
+  "url": "mailto:cperciva@tarsnap.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "0c4c4b214b",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Tata Play",
+  "url": "https://www.tataplay.com/bug-bounty-hunter",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "tataplay.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "d877dd153a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "TeamUnify",
+  "url": "mailto:security@teamunify.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "8fb8128d5e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Tele2",
+  "url": "mailto:beveiligingsmeldpunt@tele2.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "8de49603b7",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Telekom",
+  "url": "mailto:cert@telekom.de?subject=bug_bounty",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "743c741c86",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Telenet",
+  "url": "https://go.intigriti.com/telenet",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "9a482dbc4d",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Test-Aankoop",
+  "url": "https://go.intigriti.com/testaankoop",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "07fdc2bd6c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "The Internet",
+  "url": "https://hackerone.com/internet",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "bac9d93776",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "The Mastercoin Foundation",
+  "url": "https://cobalt.io/the-mastercoin-foundation",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "0f3c618c39",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ThisData",
+  "url": "https://hackerone.com/thisdata",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "8ba1522d69",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "TimeTrex",
+  "url": "https://cobalt.io/timetrex",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "bf093a5fa2",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ToyTalk",
+  "url": "https://hackerone.com/toytalk",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "eba48dfd84",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Trello",
+  "url": "https://hackerone.com/trello",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "39a2da9a6f",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Tuenti",
+  "url": "http://corporate.tuenti.com/en/contact/security",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "corporate.tuenti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "b975c4b267",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Tweakers",
+  "url": "https://go.intigriti.com/tweakers",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "3eec22d12a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Twilio",
+  "url": "https://bugcrowd.com/twilio",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "dfff6bb57c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Twitch",
+  "url": "mailto:security@twitch.tv",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "f313054990",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Twitter",
+  "url": "https://hackerone.com/twitter",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "2005b6dabe",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Uber",
+  "url": "mailto:security-abuse@uber.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "b3c9b64d2d",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Ubiquiti Networks",
+  "url": "https://hackerone.com/ubnt",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "98b279e0e2",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Unitag",
+  "url": "mailto:security@unitag.io",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "bbe5ed38ee",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Urban Dictionary",
+  "url": "https://hackerone.com/urbandictionary",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "28f5c98ee3",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Uzbey",
+  "url": "https://hackerone.com/uzbey",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "e708970f0f",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Valve Software",
+  "url": "mailto:security@valvesoftware.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "de52bbac5d",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "VeChainThor",
+  "url": "https://hackenproof.com/vechain/vechainthor",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackenproof.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "74e12ef50c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "VeChainThor Wallet",
+  "url": "https://hackenproof.com/vechain/vechainthor-wallet",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackenproof.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "b2ecb5b2a9",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "VCE",
+  "url": "mailto:security-alerts@vce.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "64deed521a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Venmo",
+  "url": "mailto:security@venmo.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "a6ef89aff3",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Version Cake",
+  "url": "https://hackerone.com/versioncake",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "42ff61b0bd",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Viadeo",
+  "url": "mailto:security@viadeo.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "195b414894",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Vimeo",
+  "url": "https://hackerone.com/vimeo",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "3daa0fc9f8",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "VK.com",
+  "url": "https://hackerone.com/vkcom",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "8b31f79f5d",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Volusion",
+  "url": "https://bugcrowd.com/volusion",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "1184580ba9",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "VPNSox",
+  "url": "https://cobalt.io/vpnsox",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "4251e7ee8e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "vulners.com",
+  "url": "https://hackerone.com/vulnerscom",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "3222da2984",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Vultr",
+  "url": "https://www.vultr.com/bug-bounty/",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "vultr.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "7387d25d5a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Webconverger",
+  "url": "mailto:security@webconverger.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "488c67fa7c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Websecurify",
+  "url": "http://campaigns.websecurify.com/money-for-bugs/#contact",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "campaigns.websecurify.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "b65693a84c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Weebly",
+  "url": "https://cobalt.io/weebly",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "27918755bc",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "WePay",
+  "url": "https://hackerone.com/wepay",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "154992c08d",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Whisper",
+  "url": "https://hackerone.com/whisper",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "c2e45a0586",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "WHMCS",
+  "url": "https://bugcrowd.com/whmcs",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugcrowd.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "bugcrowd",
+  "id": "f05476c6d0",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Windthorst ISD",
+  "url": "http://www.windthorstisd.net/BugReport.cfm",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "windthorstisd.net",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "7adf82a1f7",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "withinsecurity",
+  "url": "https://hackerone.com/withinsecurity",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "4bdeef9bc3",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "WizeHive",
+  "url": "mailto:security@wizehive.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "d0acc764a4",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Woorank",
+  "url": "https://go.intigriti.com/woorank",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "go.intigriti.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "e9d019eb63",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "WordPoints",
+  "url": "https://hackerone.com/wordpoints",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "dce1643ea8",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Wordware",
+  "url": "https://cobalt.io/wordware",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "cobalt.io",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "9096ba81e5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "WP API",
+  "url": "https://hackerone.com/wp-api",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "8fe8c1be2c",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Xen Project",
+  "url": "mailto:security@xenproject.org",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "e67d5e3141",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Yahoo",
+  "url": "https://hackerone.com/yahoo",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "66086488c5",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Yandex",
+  "url": "https://yandex.com/bugbounty/report",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "yandex.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "f9211bdf70",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Yanomo",
+  "url": "mailto:support@yanomo.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "93c3ac9948",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Yatra",
+  "url": "https://www.yatra.com/online/bug-bounty",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "yatra.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "2947277c76",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Yesware",
+  "url": "mailto:security@yesware.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "165a2fa654",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Zapier",
+  "url": "mailto:security@zapier.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "7a8c76aa00",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Zaption",
+  "url": "https://hackerone.com/zaption",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "f135bd26c6",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "ZenCash",
+  "url": "mailto:security@zencash.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "0ce890f197",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Zendesk",
+  "url": "https://hackerone.com/zendesk",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "bbc6f13e87",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Zetetic",
+  "url": "mailto:support@zetetic.net",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "c49f773f35",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Ziggo",
+  "url": "mailto:security@ziggo.nl",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "1fd5a847d3",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Zimbra",
+  "url": "mailto:security@zimbra.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "ed27d432ad",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Zoho",
+  "url": "https://bugbounty.zoho.com/bb/info",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "bugbounty.zoho.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "9cb896a07e",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Zomato",
+  "url": "https://hackerone.com/zomato",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "bbe94f00fa",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Zopim",
+  "url": "https://hackerone.com/zopim",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "hackerone.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "hackerone",
+  "id": "86c03a1c3a",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Zynga",
+  "url": "mailto:whitehat@zynga.com",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "3ee68b4415",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ },
+ {
+  "title": "Coding Ninjas",
+  "url": "https://www.codingninjas.com/bug-bounty",
+  "upstream_section": "Available Programs",
+  "kind": "program",
+  "author": null,
+  "host": "codingninjas.com",
+  "year": null,
+  "bounty_usd": null,
+  "origin": "blog",
+  "id": "db69173fe9",
+  "sources": [
+   "awesome-bug-bounty"
+  ],
+  "category": "program",
+  "tags": [],
+  "curated_score": 1
+ }
+]
