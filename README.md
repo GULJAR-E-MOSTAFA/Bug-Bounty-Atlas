@@ -11,7 +11,7 @@
 </div>
 
 ## What this is
-Merged and re-organised from:
+  Inspired  and re-organised from:
 - [devanshbatham/Awesome-Bugbounty-Writeups](https://github.com/devanshbatham/Awesome-Bugbounty-Writeups)
 - [ngalongc/bug-bounty-reference](https://github.com/ngalongc/bug-bounty-reference)
 - [djadmin/awesome-bug-bounty](https://github.com/djadmin/awesome-bug-bounty) (CC0)
